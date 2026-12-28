@@ -41,29 +41,30 @@ don't edit by hand.
 | 2026-12-08 | 8bd6075 | 31 | -23 | 7 | 0 |
 | 2026-12-15 | 58397f1 | 31 | -23 | 7 | 0 |
 | 2026-12-21 | 5f03283 | 31 | -23 | 7 | 0 |
+| 2026-12-28 | 8d21881 | 31 | -23 | 7 | 0 |
 
-## Last round — 2026-12-21 (5f03283) vs https://www.jeetio.com
+## Last round — 2026-12-28 (8d21881) vs https://www.jeetio.com
 
 | # | hole | band | strokes | rtt | missed checks |
 |---|------|------|---------|-----|---------------|
-| 1 | Hog 2.6 Cycle | top | 1 | 3004ms | — |
-| 2 | Golem Beatdown | high | 1 | 534ms | — |
-| 3 | LavaLoon | high | 1 | 568ms | — |
-| 4 | X-Bow 2.9 Siege | top | 1 | 416ms | — |
-| 5 | Classic Log Bait | top | 1 | 397ms | — |
-| 6 | Mega Knight Bridge Spam | mid | 2 | 399ms | relevant |
-| 7 | Royal Giant Cycle | high | 3 | 395ms | relevant, golden |
-| 8 | Graveyard Freeze | high | 1 | 525ms | — |
-| 9 | Miner Poison Control | top | 2 | 404ms | relevant |
-| 10 | P.E.K.K.A Bridge Spam | high | 2 | 348ms | golden |
-| 11 | Elixir Golem Heal | mid | 3 | 349ms | relevant, golden |
-| 12 | LumberLoon Freeze | high | 1 | 386ms | — |
-| 13 | Mortar Bait | top | 2 | 364ms | relevant |
-| 14 | Three Musketeers Pump | high | 2 | 353ms | relevant |
-| 15 | Hog Earthquake | mid | 2 | 411ms | relevant |
-| 16 | Splashyard | high | 2 | 422ms | relevant |
-| 17 | Mid-ladder Menace | mid | 2 | 447ms | relevant |
-| 18 | Sparky Royal Giant | mid | 2 | 275ms | relevant |
+| 1 | Hog 2.6 Cycle | top | 1 | 3273ms | — |
+| 2 | Golem Beatdown | high | 1 | 397ms | — |
+| 3 | LavaLoon | high | 1 | 412ms | — |
+| 4 | X-Bow 2.9 Siege | top | 1 | 385ms | — |
+| 5 | Classic Log Bait | top | 1 | 360ms | — |
+| 6 | Mega Knight Bridge Spam | mid | 2 | 358ms | relevant |
+| 7 | Royal Giant Cycle | high | 3 | 379ms | relevant, golden |
+| 8 | Graveyard Freeze | high | 1 | 369ms | — |
+| 9 | Miner Poison Control | top | 2 | 358ms | relevant |
+| 10 | P.E.K.K.A Bridge Spam | high | 2 | 349ms | golden |
+| 11 | Elixir Golem Heal | mid | 3 | 363ms | relevant, golden |
+| 12 | LumberLoon Freeze | high | 1 | 370ms | — |
+| 13 | Mortar Bait | top | 2 | 376ms | relevant |
+| 14 | Three Musketeers Pump | high | 2 | 390ms | relevant |
+| 15 | Hog Earthquake | mid | 2 | 311ms | relevant |
+| 16 | Splashyard | high | 2 | 388ms | relevant |
+| 17 | Mid-ladder Menace | mid | 2 | 349ms | relevant |
+| 18 | Sparky Royal Giant | mid | 2 | 356ms | relevant |
 
 ## War Decks probe — last round
 
@@ -71,10 +72,10 @@ don't edit by hand.
 
 ```json
 {
-  "at": "2026-12-21T21:21:09.691Z",
+  "at": "2026-12-28T23:05:28.056Z",
   "health": {
     "status": 200,
-    "ms": 97,
+    "ms": 142,
     "ok": true,
     "env": {
       "API_BASE_URL": true,
@@ -88,18 +89,18 @@ don't edit by hand.
       "path": "/clash/cards",
       "ok": true,
       "status": 200,
-      "ms": 34
+      "ms": 69
     }
   },
   "players": [
     {
       "tag": "#LJCUR0VV",
       "status": 200,
-      "ms": 26606,
+      "ms": 26685,
       "decks": 4,
       "band": "top",
       "ref": 16,
-      "ownedCount": 123,
+      "ownedCount": 124,
       "notes": [],
       "advisor": {
         "used": false,
@@ -109,20 +110,20 @@ don't edit by hand.
         "swapsApplied": 0
       },
       "deckNames": [
-        "Giant Skeleton Evo Ram Hero Wizard (8 cards, Duel opener)",
-        "Hog 2.6 · Hero Musketeer (8 cards, Duel second)",
-        "Golem Hero Mini P.E.K.K.A Night Witch (8 cards, Duel closer)",
+        "P.E.K.K.A Bridge Spam (8 cards, Duel opener)",
+        "Hog Mighty Miner Evo Cannon 2.6 (8 cards, Duel second)",
+        "Hero Knight Log Bait 2.9 (8 cards, Duel closer)",
         "Evo Mortar Cart · Hero Berserker (8 cards, 1v1 / boat)"
       ]
     },
     {
-      "tag": "#P92LLUR8",
+      "tag": "#PYJYPGL22",
       "status": 200,
-      "ms": 12205,
+      "ms": 5868,
       "decks": 4,
       "band": "top",
       "ref": 16,
-      "ownedCount": 123,
+      "ownedCount": 124,
       "notes": [],
       "advisor": {
         "used": false,
@@ -132,17 +133,17 @@ don't edit by hand.
         "swapsApplied": 0
       },
       "deckNames": [
-        "Evo Mortar Cart · Hero Berserker (8 cards, Duel opener)",
-        "Hero Knight Log Bait 2.9 (8 cards, Duel second)",
-        "P.E.K.K.A Bridge Spam (8 cards, Duel closer)",
+        "Golem Hero Mini P.E.K.K.A Night Witch (8 cards, Duel opener)",
+        "Evo Mortar Cart · Hero Berserker (8 cards, Duel second)",
+        "Giant Skeleton Evo Ram Hero Wizard (8 cards, Duel closer)",
         "Hog Mighty Miner Evo Cannon 2.6 (8 cards, 1v1 / boat)"
       ]
     }
   ],
   "members": {
     "status": 200,
-    "ms": 325,
-    "count": 44
+    "ms": 447,
+    "count": 45
   }
 }
 ```
