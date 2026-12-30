@@ -32,9 +32,12 @@ credentials and talks to no Supercell endpoint directly.
 - Fonts: Geist via the `geist` npm package (`geist/font/sans|mono`), NOT `next/font/google`.
   Same self-hosted output and CSS variables; the difference is `next build` no longer
   phones fonts.googleapis.com, which made builds fail anywhere Google is blocked.
-- `clash-royale-apis/` (sibling repo) — LEGACY and DEAD. Its lambdas carry a JWT IP-locked
-  to a decommissioned NAT EIP, so they cannot succeed from anywhere. Do not build on it.
-  It still bills (NAT t3.nano + EIP + ALB) and is slated for teardown.
+- `shengqiw/clash-royale-apis` (sibling repo, private) — **the LIVE backend** behind
+  `API_BASE_URL`: a Fastify server whose `gcp.yml` builds an image, pushes it to Docker Hub
+  and deploys it to the GCP VM on every push to its `master`. Do not archive or delete it.
+  Only its `_legacy-aws/` folder is dead: those lambdas carry a JWT IP-locked to a
+  decommissioned NAT EIP. Any AWS resources left from it (NAT t3.nano + EIP + ALB) are slated
+  for teardown; whether they still bill was not confirmed as of 2026-12-30.
 
 ## Hard rules
 
@@ -163,8 +166,8 @@ The site installs to a phone home screen and survives a dead connection. Pieces:
 - **Vercel auto-deploys every push to `master`** — repo `shengqiw/ClashRoyaleJeetio`. There
   is no `vercel` CLI and no `.vercel` link on Shen's Mac, so pushing master IS deploying.
   Env vars must be set in the Vercel project, not just `.env.local`.
-- DNS: jeetio.com is at Namecheap and had NO A records as of Aug 2026 — the domain points
-  nowhere until aimed at Vercel (A 76.76.21.21 / CNAME cname.vercel-dns.com).
+- DNS: jeetio.com is at Namecheap and points at Vercel (checked 2026-12-30): the apex A record
+  redirects to `www.jeetio.com`, which is a CNAME to Vercel and serves the site.
 
 ## Comms
 
